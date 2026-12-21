@@ -150,7 +150,7 @@ class TestPositionSensorDynamicCreation:
 
         added_entities = []
 
-        def mock_add_entities(entities, update_before_add):
+        def mock_add_entities(entities, update_before_add=False):
             added_entities.extend(entities)
 
         _setup_position_listener(
@@ -186,7 +186,7 @@ class TestPositionSensorDynamicCreation:
         from custom_components.saxo_portfolio.sensor import _setup_position_listener
 
         _setup_position_listener(
-            mock_hass, mock_config_entry, mock_coordinator, lambda e, u: None
+            mock_hass, mock_config_entry, mock_coordinator, lambda e, u=False: None
         )
         mock_coordinator.get_position_ids.return_value = ["aapl_stock", "msft_stock"]
 

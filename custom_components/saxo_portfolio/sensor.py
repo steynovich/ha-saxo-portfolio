@@ -116,7 +116,7 @@ def _setup_position_listener(
                 SaxoPositionSensor(coordinator, position_slug)
                 for position_slug in new_positions
             ]
-            async_add_entities(new_entities, True)
+            async_add_entities(new_entities)
             known_positions.update(new_positions)
 
     # Register listener for coordinator updates
@@ -189,7 +189,7 @@ async def async_setup_entry(
         len(entities),
         config_entry.entry_id,
     )
-    async_add_entities(entities, True)
+    async_add_entities(entities)
 
     # Set up listener for position changes if enabled
     if coordinator.position_sensors_enabled:
