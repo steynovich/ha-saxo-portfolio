@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.10.0] - 2026-12-21
+
+### ⚠️ Check before upgrading
+- **Minimum Home Assistant version is 2026.10.** HA 2026.9 replaced voluptuous with probatio, and the integration now uses probatio directly. Older versions can't load the integration.
+
+### Fixed
+- **Faster startup**: the sensor platform no longer requests a second full refresh right after the initial one. That extra refresh included the 0–30 s multi-account stagger and a full API fetch, which caused the "Setup of sensor platform saxo_portfolio is taking over 10 seconds" warning.
+
+### Changed
+- Schema validation imports `probatio` instead of `voluptuous`, and `ButtonDeviceClass` is imported from `homeassistant.components.button.const`, matching HA 2026.10.
+- Development dependencies updated: Home Assistant 2026.10.4, pytest-homeassistant-custom-component 0.13.375, ruff 0.17.8, mypy 2.5.0 and aiohttp 3.14.5. Pre-commit hooks updated to pre-commit-hooks v6.0.0, ruff v0.17.8 and mypy v2.5.0.
+
+### Removed
+- Stale `requirements.txt`, which still listed the dropped `saxo-openapi` and `pytz` packages.
+
 ## [2.9.1] - 2026-10-05
 
 Bug-fix release with internal refactoring. No breaking changes.
