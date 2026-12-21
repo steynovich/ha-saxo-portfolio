@@ -63,7 +63,7 @@ The integration creates eleven sensors, each with your Saxo Client ID in its ent
 
 1. **Saxo Bank account**: you need an active Saxo Bank account
 2. **Developer application**: create an application in the [Saxo Developer Portal](https://www.developer.saxo/openapi/appmanagement)
-3. **Home Assistant**: version 2026.3 or later (the first release that runs on Python 3.14, which this integration requires)
+3. **Home Assistant**: version 2026.10 or later
 
 ## Installation
 

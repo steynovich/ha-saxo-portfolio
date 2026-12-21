@@ -7,7 +7,7 @@ import logging
 from typing import Any
 
 import aiohttp
-import voluptuous as vol
+import probatio as vol
 from homeassistant.config_entries import ConfigFlowResult
 from homeassistant.helpers import config_entry_oauth2_flow
 from homeassistant.helpers.aiohttp_client import async_get_clientsession

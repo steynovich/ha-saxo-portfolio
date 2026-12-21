@@ -20,7 +20,7 @@ classifiers = [
     "Topic :: Home Automation",
 ]
 dependencies = [
-    "homeassistant>=2026.3.0",
+    "homeassistant>=2026.10.0",
     "aiohttp>=3.11.0",
 ]
 
@@ -28,7 +28,7 @@ dependencies = [
 dev = [
     "pytest>=8.0.0",
     "pytest-asyncio>=0.24.0",
-    "pytest-homeassistant-custom-component>=0.13.200",
+    "pytest-homeassistant-custom-component>=0.13.375",
     "ruff>=0.8.0",
     "mypy>=2.3.0",
     "pre-commit>=4.0.0",
